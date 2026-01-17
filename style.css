@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.work-sans-font{
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.header{
+    
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+.menu{
+    padding-top: 30px;
+    display: grid;
+    gap: 15px;
+    grid-auto-flow: column;
+
+}
+.menu a{
+    color: black;
+    font-weight: 500;
+}
+.menu a:hover{
+    color: rgb(35, 110, 209);
+    font-weight: 500;
+}
+.banner{
+    background-color: antiquewhite;
+}
+.hero{
+    text-align: center;
+}
+.btn{
+    padding: 10px;
+    background-color: orange;
+    color: white;
+    border: 1px solid rgb(255, 127, 81);
+    border-radius: 5px;
+}
+.btn:hover{
+    padding: 10px;
+    background-color: rgb(255, 185, 55);
+    color: white;
+}
+.banner-img img{
+    width: 80vw;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.hero h1{
+    font-size: 3rem
+}
+.hero p{
+    font-size: 1rem;
+}
+
+/* for mobile device */
+@media screen and (max-width:576px) {
+    .header{
+    
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+.title h1{
+    font-size: 18px;
+}
+.menu{
+     grid-auto-columns: 1fr;
+    display: grid;
+    
+    grid-auto-flow: column;
+
+}
+.menu a{
+    font-size: 12px;
+    
+}
+.hero h1{
+    font-size: 2rem
+}
+.hero p{
+    font-size: 0.8rem;
+}
+
+
+}
