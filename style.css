@@ -57,6 +57,30 @@
 .hero p{
     font-size: 1rem;
 }
+.quickList{
+    
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    gap: 30px;
+}
+.team-img{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+.team-img img{
+    width: 250px;
+}
+.quick-content span{
+    color: orange;
+}
+
+
+
+
 
 /* for mobile device */
 @media screen and (max-width:576px) {
@@ -87,6 +111,24 @@
 .hero p{
     font-size: 0.8rem;
 }
+
+.quickList{
+    display: block;
+    text-align: center;
+   
+}
+.team-img{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+   
+}
+.team-img img{
+    width: 100%;
+    margin: 0 auto;
+    height: auto;
+}
+
 
 
 }
